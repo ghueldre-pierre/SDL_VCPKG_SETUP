@@ -39,6 +39,8 @@ vcpkg add port sdl3[wayland,x11]
 ## Build instructions
 
 ```
+git submodule init
+git submodule update --depth 1
 cmake --preset=debug
 cmake --build --preset=debug
 ```
