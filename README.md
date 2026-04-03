@@ -24,7 +24,7 @@ ninja: build stopped: subcommand failed.
 
 ## My setup
 
-Commands to run on Linux :
+Commands that have runned to setup vcpkg :
 
 ```
 ./vendor/vcpkg/bootstrap-vcpkg.sh
@@ -36,11 +36,14 @@ vcpkg new --application
 vcpkg add port sdl3[wayland,x11]
 ```
 
+## Build instructions
+
 ```
 cmake --preset=debug
+cmake --build --preset=debug
 ```
 
-***
+## Troubleshooting
 
 If you encounter an error like this:
 
@@ -60,11 +63,3 @@ CMake Error at vendor/vcpkg/scripts/buildsystems/vcpkg.cmake:908 (_find_package)
 2. call `cmake --preset=debug` again
 
 *src: [How to fix vcpkg "Could not find a package configuration file provided by"?](https://stackoverflow.com/a/79628355)*
-
-***
-
-Finally :
-
-```
-cmake --build --preset=debug
-```
